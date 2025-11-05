@@ -1,0 +1,10 @@
+api:
+  url: "http://127.0.0.1:5005" # Base URL for the API
+  timeout: 60 # Timeout for API requests
+  max_workers: 50 # Maximum number of concurrent workers (increase for faster processing, decrease if API errors occur)
+  retry:
+    max_attempts: 4 # Maximum number of retry attempts per request
+    backoff_factor: 0.2 # Base seconds for exponential backoff
+    max_backoff: 2.0 # Cap for backoff sleep seconds
+    status_codes: [429, 500, 502, 503, 504] # HTTP status codes to retry
+  company_timeout_seconds: 120 # Give up on a single company after this many seconds

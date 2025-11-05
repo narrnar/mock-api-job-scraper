@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/swe/__init__.py
+src/swe/db.py
+src/swe/models.py
+src/swe/scraper.py
+src/swe.egg-info/PKG-INFO
+src/swe.egg-info/SOURCES.txt
+src/swe.egg-info/dependency_links.txt
+src/swe.egg-info/requires.txt
+src/swe.egg-info/top_level.txt
